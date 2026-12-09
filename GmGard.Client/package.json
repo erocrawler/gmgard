@@ -19,6 +19,6 @@
     "tailwindcss": "^4.1.0",
     "@tailwindcss/cli": "^4.1.0",
     "daisyui": "^5.5.0",
-    "terser": "^5.36.0"
+    "terser": "^5.51.3"
   }
 }
